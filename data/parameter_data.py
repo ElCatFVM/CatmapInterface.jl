@@ -98,7 +98,8 @@ def generate_doublebond_dict():
          'OCHCHO' : 0.,
          'OCCO'   : 0.3,
          'OCCOH'  : 0.15,
-         'CCO'    : 0.15
+         'CCO'    : 0.15,
+         'CHCO'   : 0.15
         }
     return d
 

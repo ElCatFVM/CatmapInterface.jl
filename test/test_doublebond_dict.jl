@@ -14,6 +14,7 @@ function test_doublebond_dict_loading()
         @test haskey(doublebond_dict, "OCCO")
         @test doublebond_dict["COOH"] == 0.25
         @test doublebond_dict["OCCO"] == 0.3
+        @test doublebond_dict["CHCO"] == 0.15
     end
 end
 
